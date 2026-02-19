@@ -1,0 +1,117 @@
+.header-logo{ max-width: 230px;}
+.tv-hero-section.style-5 .hero-left .hero-title{ font-size: clamp(35px, 3.646vw, 70px);}
+.home-page-logo-marque-background-custom{ background: var(--theme-color);}
+.tv-brands-section.style-3 .brands-slider-three::after,
+.tv-brands-section.style-3 .brands-slider-three::before{ display: none;}
+
+.tv-project-section.style-3 .project-filter-buttons .menu-filtering{ max-width: unset;}
+.tv-about-section.style-2 .about-right .about-right-content .content .text p{ max-width: 450px;}
+.tv-brands-section.style-3 .sponsors-outer .brand-item{ display: flex; align-items: center;}
+
+.tv-cta-section.style-4 .overlay{ background: linear-gradient( 100deg, rgba(7, 40, 118, 0) 0%, rgba(12, 48, 135, 0) 21%, #1F4786 31%, #1F4786 100% );}
+.tv-project-single-box::before{ background: linear-gradient( 0deg, #1F4786 0%, #1F4786 15%, rgba(31, 71, 134, 0) 57%, rgba(31, 71, 134, 0) 100% );}
+.tv-project-single-box .project-info .icon-box{ background: #fff;}
+.tv-project-single-box .project-info .icon-box i{ color: var(--theme-color);}
+.mbm-overlay{ mix-blend-mode: saturation;}
+.bg-dark{ background-color: #1F4786 !important;}
+.footer-section .footer-brand .contact-info .contact-item a i{ color: #fff;}
+.footer-section .footer-brand .social-links a{ background: #fff; color: var(--theme-color);}
+
+.space, .space-bottom{ padding-bottom: clamp(36px, 4.167vw, 80px);}
+.space, .space-top{ padding-top: clamp(36px, 4.167vw, 80px);}
+
+.footer-widget ul li a{ text-transform: capitalize;}
+.main-menu ul li a{ text-transform: uppercase;}
+
+
+.client-section.custom-padding{ padding:clamp(25px, 2.604vw, 50px) 0 clamp(30px, 3.125vw, 60px) 0; }
+
+body:has(.tv-breadcrumb-section) .tv-header.header-style5{ position: initial;}
+.tv-service-section .tv-service-inner .tv-service-item .service-left{ min-width: 500px;}
+
+.tv-feature-section.current-partnership-section .tv-feature-box{ height: 100%;}
+
+.tv-feature-section .tv-feature-box .icon-top .icon i{ height: unset; width: unset; font-size: 20px; font-weight: 700; font-style: normal;}
+
+.tv-feature-section .tv-feature-box h2{ max-width: 300px;}
+
+.tv-breadcrumb-section .tv-breadcrumb-inner{ background-color: var(--theme-color);}
+.tv-breadcrumb-section .tv-breadcrumb-inner{ padding-block: clamp(45px, 5.208vw, 100px);}
+
+.tv-choose-section.style-2 .tv-choose-right-box .feature-grid{ grid-template-columns: repeat(2,1fr); gap: 24px;}
+
+.tv-cta-section.style-4.custom .cta-left,
+.tv-cta-section.style-4.custom .cta-right{ position: relative; z-index: 999; }
+.tv-cta-section.style-4.custom .cta-left p,
+.tv-cta-section.style-4.custom .cta-right p{ color: #fff;}
+.tv-cta-section.style-4.custom .cta-right{ text-align: left !important;}
+
+.tv-contact-section.inner .contact-content-wrap .contact-info .contact-item .info p{ max-width: 300px;}
+.tv-cta-section.inner .image-grid .image-box{ max-width: unset; height: unset;}
+.tv-cta-section.inner .image-grid{ max-width: unset;}
+.tv-cta-section.inner .image-grid .image-box .image-item{ width: 200px; height: 200px; border-radius: 0; padding: 10px;}
+.tv-cta-section.inner.custom-1 .image-grid .image-box .image-item{ background-color: #F2F2F2; border: 1px solid var(--theme-color);}
+
+
+.tv-cta-section.custom-2 .row{ flex-direction: row-reverse;}
+
+.client-section.client_section_v2 .row{ --bs-gutter-y: 24px; }
+
+@media only screen and (orientation:landscape) {
+body { -webkit-text-size-adjust:none; }
+}
+@media only screen and (orientation:portrait) {
+body { -webkit-text-size-adjust:none; }
+}
+
+@media screen and (max-width: 1199px){
+    .main-menu a{ font-size: 15px;}
+	
+}
+@media screen and (max-width: 991px){
+    .tv-about-section.style-2 .about-right .about-right-content .content .text p{ max-width: unset;}
+    .tv-hero-section.style-5{ padding: 140px 0 0px;}
+}
+
+
+
+/*NEW GRID SYSTEM*/
+@media screen and (max-width:767px){
+
+}
+
+@media screen and (max-width:575px){
+    
+}
+
+@media screen and (max-width:500px){
+    .tv-testimonial-section.style2 .testi-slider-two .array-button{ display: none;}
+}
+
+@media screen and (max-width:400px){
+
+}
+
+@media screen and (max-width:350px){
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
